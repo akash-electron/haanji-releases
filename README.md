@@ -1,0 +1,25 @@
+# HaanJi releases
+
+**Say "haan" to your AI coder from your phone.**
+
+HaanJi reads your AI coding agent's permission requests (Claude Code first) aloud on your phone. Answer by voice or with a tap, from anywhere in the house.
+
+This repository holds only the downloadable builds. Source code is private for now.
+
+## Download
+Latest Android app: **[Releases](https://github.com/akash-electron/haanji-releases/releases/latest)** → `HaanJi-vX.Y.Z.apk`
+
+- Android 8.0 or newer (64-bit phone for the "Hi Electron" wake word)
+- Needs the HaanJi hub running on your Mac, on the same Wi-Fi
+- Install: open the APK on the phone and allow "Install unknown apps" once
+
+## What it does
+- Speaks each request: "Sir, 3 requests are pending. Shall I read them?"
+- Understands Hindi, English and Hinglish answers
+- Dangerous commands need "haan" + a 2-digit code
+- Pairs with your Mac by QR, encrypted and local; no cloud account
+
+## Check a download
+Each release lists the SHA-256 of its APK: `shasum -a 256 HaanJi-*.apk`
+
+Built by Electron · Instagram [@dev_electron](https://instagram.com/dev_electron)
