@@ -18,7 +18,7 @@ Latest: **[Releases](https://github.com/akash-electron/haanji-releases/releases/
 - First open: right-click HaanJi → Open (not notarized yet), or System Settings → Privacy & Security → Open Anyway
 - HaanJi sets up the hub on first run, then shows a QR under Pair; scan it from the phone
 
-**Away from home:** install [Tailscale](https://tailscale.com/download) on the Mac and the phone (same account), scan a new QR once, and keep the Mac awake.
+**Away from home:** coming soon. For now the phone and the Mac must be on the same Wi-Fi.
 
 ## What it does
 - Speaks each request: "Sir, 3 requests are pending. Shall I read them?"
