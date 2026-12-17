@@ -1,32 +1,39 @@
-# HaanJi releases
+# Nod releases (formerly HaanJi)
 
-**Say "haan" to your AI coder from your phone.**
+**Approve Claude Code from your phone.**
 
-HaanJi reads your AI coding agent's permission requests (Claude Code first) aloud on your phone. Answer by voice or with a tap, from anywhere in the house.
+Nod shows Claude Code's permission requests on your phone. Tap **Allow** or **Deny**. It also speaks a short line when Claude asks for permission, when a task finishes, and when everything is done.
 
 This repository holds only the downloadable builds. Source code is private for now.
 
 ## Download
 Latest: **[Releases](https://github.com/akash-electron/haanji-releases/releases/latest)**
 
-**Phone** → `HaanJi-vX.Y.Z.apk`
-- Android 8.0 or newer (64-bit phone for the "Hi Electron" wake word)
-- Install: open the APK on the phone and allow "Install unknown apps" once
+**Phone** → `Nod-vX.Y.Z.apk`
+- Android 8.0 or newer
+- Install: open the APK on the phone and allow "Install unknown apps" once. Later updates install from inside the app.
 
-**Mac** → `HaanJi-Mac-X.Y.Z.dmg` (Apple Silicon, macOS 13+)
-- Open the .dmg and drag HaanJi to Applications
-- First open: right-click HaanJi → Open (not notarized yet), or System Settings → Privacy & Security → Open Anyway
-- HaanJi sets up the hub on first run, then shows a QR under Pair; scan it from the phone
+**Mac** → `Nod-Mac-X.Y.Z.dmg` (Apple Silicon, macOS 13+)
+- Open the .dmg and drag Nod to Applications
+- First open: right-click Nod → Open (not notarized yet), or System Settings → Privacy & Security → Open Anyway
+- Nod sets up the hub on first run, then shows a QR code under Pair. Scan it from the phone.
 
-**Away from home:** coming soon. For now the phone and the Mac must be on the same Wi-Fi.
+**Windows** → `Nod-Windows-X.Y.Z-setup.exe`
+- Per-user install, no admin needed. Not code-signed yet: if SmartScreen warns, choose More info → Run anyway.
+
+**Linux** → `Nod-Linux-X.Y.Z-x86_64.AppImage` or `nod_X.Y.Z_amd64.deb`
+
+**Away from home:** the phone and the computer should be on the same Wi-Fi, or set up the relay.
 
 ## What it does
-- Speaks each request: "Sir, 3 requests are pending. Shall I read them?"
-- Understands Hindi, English and Hinglish answers
-- Dangerous commands need "haan" + a 2-digit code
-- Pairs with your Mac by QR, encrypted and local; no cloud account
+- Shows every permission request as a notification with Allow and Deny
+- Risky requests need an extra confirm step inside the app
+- Speaks short English announcements: request, task finished, all done
+- A connected phone speaks. Your computer speaks only when no phone is connected.
+- Sound goes to your earphones when they are connected
+- Pairs with your computer by QR code, encrypted and local. No cloud account, no analytics, no microphone.
 
 ## Check a download
-Each release lists the SHA-256 of its APK: `shasum -a 256 HaanJi-*`
+Each release lists its files. Verify with `shasum -a 256 Nod-*`.
 
 Built by Electron · Instagram [@dev_electron](https://instagram.com/dev_electron)
